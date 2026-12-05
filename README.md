@@ -1,6 +1,6 @@
-# Haskell Case File
+# Haskell Project - Mystery Game
 
-A text detective game written in Haskell. You are called to a crime, examine the clues, pin them to your case board, and accuse a suspect. Three cases are included, each with its own story, suspects, and clues.
+A text-based interactive mystery game written in Haskell. You are called to a crime, examine the clues, pin them to your case board, and accuse a suspect. Three cases are included, each with its own story, suspects, and clues.
 
 The project is a learning exercise in functional programming. Each source file is literate Haskell (`.lhs`), so the explanations sit next to the code.
 
